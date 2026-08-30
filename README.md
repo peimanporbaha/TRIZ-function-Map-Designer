@@ -1,0 +1,1 @@
+# TRIZ-function-Map-Designer
